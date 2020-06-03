@@ -1,9 +1,9 @@
 **Boneblock**
 This map, created by VideoCarp1, is yet another special type of skyblock. You bridge with carrots. You bridge with seeds. You bridge with kelp. How can you do that, with seeds or carrots? In this map, you craft bone blocks from bonemeal to get to different islands.
 
-    You start out with a tree, a composter and some full grown crops. Infinite water is more than possible. You compost the crops into bonemeal and you turn that bonemeal into bone blocks and bridge your way. I recommend bridging to the skeleton grinder nearby, it will make things a lot easier.
+You start out with a tree, a composter and some full grown crops. Infinite water is more than possible. You compost the crops into bonemeal and you turn that bonemeal into bone blocks and bridge your way. I recommend bridging to the skeleton grinder nearby, it will make things a lot easier.
 
-    Feel free to add or remove keep inventory. The End and the Nether are 100% possible. The ender dragon’ll be the easy part for you, it won’t be too hard to beat it normally. The Wither however will be a great challenge since you won’t be able to get enchanted golden apples (due to removal of the Notch apple recipe). 1 hit of the wither can easily kill you.
+Feel free to add or remove keep inventory. The End and the Nether are 100% possible. The ender dragon’ll be the easy part for you, it won’t be too hard to beat it normally. The Wither however will be a great challenge since you won’t be able to get enchanted golden apples (due to removal of the Notch apple recipe). 1 hit of the wither can easily kill you.
 
     You will be limited to nothing but regular golden apples. Make sure to coat all important buildings you have with water so that the wither won’t destroy them. The Sky Treasure is intentional and a generator could have been made but I decided that I need to reward the players for all their hard work instead of making them grind even more. Another challenge you will face while fighting the wither is the fact that in the second stage, you’ll only be able to melee it.
 
